@@ -4,16 +4,18 @@
 <meta name="robots" content="noindex">
 <title>2팀 AquaCarrier 시연 영상</title>
 <script>
-// 영상 업로드 후 아래 TARGET에 유튜브 주소(예: https://youtu.be/XXXX)를 넣으면 QR이 바로 재생 화면으로 이동한다.
+// TARGET에 유튜브 주소를 넣으면 그쪽으로 이동한다. 비어 있으면 아래 영상(video.mp4)을 이 페이지에서 바로 재생한다.
 var TARGET = "";
 if (TARGET) { location.replace(TARGET); }
 </script>
 <style>
-body{margin:0;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;background:#12355b;color:#fff;
-display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
-.b{padding:32px 20px} .t{display:inline-block;background:#e0662b;padding:6px 14px;border-radius:8px;font-weight:800}
-h1{font-size:26px;margin:18px 0 8px} p{opacity:.85;line-height:1.6}
+body{margin:0;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;background:#12355b;color:#fff;text-align:center}
+.b{max-width:960px;margin:0 auto;padding:20px 12px 28px}
+.t{display:inline-block;background:#e26c24;padding:6px 14px;border-radius:8px;font-weight:800}
+h1{font-size:22px;margin:14px 0 14px} p{opacity:.85;line-height:1.6;font-size:14px}
+video{width:100%;border-radius:10px;background:#000}
 </style></head>
-<body><div class="b"><span class="t">2팀 AquaCarrier</span><h1>RTK 견인 드론</h1>
-<p>▶ 시연 영상 준비 중입니다.<br>2026 우주항공 분야 AI 융합 캡스톤디자인 경진대회</p>
+<body><div class="b"><span class="t">2팀 AquaCarrier</span><h1>사람 대신 물 위를 나는 RTK 견인 드론</h1>
+<video src="video.mp4" controls playsinline preload="metadata"></video>
+<p>▶ 재생 버튼을 누르세요 (2분 48초, 자막 영상 · 실측 과정은 개념 애니메이션)<br>2026 우주항공 분야 AI 융합 캡스톤디자인 경진대회</p>
 <p style="font-size:13px">국립창원대학교 거창캠퍼스 드론토목과</p></div></body></html>
