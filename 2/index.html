@@ -5,8 +5,11 @@
 <title>2팀 AquaCarrier 시연 영상</title>
 <script>
 // TARGET에 유튜브 주소를 넣으면 그쪽으로 이동한다. 비어 있으면 아래 영상(video.mp4)을 이 페이지에서 바로 재생한다.
+// 공개 기한: 2026-12-10 00:00 (KST) 이후에는 영상을 불러오지 않고 공개 종료 화면으로 이동한다.
+var EXPIRE = Date.parse("2026-12-10T00:00:00+09:00");
+if (Date.now() >= EXPIRE) { location.replace("../expired.html"); }
 var TARGET = "";
-if (TARGET) { location.replace(TARGET); }
+if (TARGET && Date.now() < EXPIRE) { location.replace(TARGET); }
 </script>
 <style>
 body{margin:0;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;background:#12355b;color:#fff;text-align:center}
